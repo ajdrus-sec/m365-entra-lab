@@ -1,0 +1,159 @@
+[
+  {
+    "id": "041/08:10",
+    "expectedSku": "suite-A",
+    "user": {
+      "accountEnabled": true,
+      "licenseAssignmentStates": [
+        {
+          "skuId": "suite-A",
+          "assignedByGroup": "staff",
+          "state": "Error",
+          "error": "CountViolation"
+        }
+      ]
+    },
+    "licenseDetails": []
+  },
+  {
+    "id": "041/08:30",
+    "expectedSku": "suite-A",
+    "user": {
+      "accountEnabled": true,
+      "licenseAssignmentStates": [
+        {
+          "skuId": "suite-A",
+          "assignedByGroup": "staff",
+          "state": "Active",
+          "error": null
+        }
+      ]
+    },
+    "licenseDetails": [
+      {
+        "skuId": "suite-A",
+        "servicePlans": [
+          {
+            "servicePlanName": "EXCHANGE_S_ENTERPRISE",
+            "provisioningStatus": "PendingProvisioning"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "041/09:15",
+    "expectedSku": "suite-A",
+    "user": {
+      "accountEnabled": true,
+      "licenseAssignmentStates": [
+        {
+          "skuId": "suite-A",
+          "assignedByGroup": "staff",
+          "state": "Active",
+          "error": null
+        }
+      ]
+    },
+    "licenseDetails": [
+      {
+        "skuId": "suite-A",
+        "servicePlans": [
+          {
+            "servicePlanName": "EXCHANGE_S_ENTERPRISE",
+            "provisioningStatus": "Success"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "042",
+    "expectedSku": "suite-A",
+    "user": {
+      "accountEnabled": true,
+      "licenseAssignmentStates": [
+        {
+          "skuId": "suite-A",
+          "assignedByGroup": "staff",
+          "state": "Active",
+          "error": null
+        }
+      ]
+    },
+    "licenseDetails": [
+      {
+        "skuId": "suite-A",
+        "servicePlans": [
+          {
+            "servicePlanName": "EXCHANGE_S_ENTERPRISE",
+            "provisioningStatus": "Disabled"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "043",
+    "expectedSku": "suite-A",
+    "user": {
+      "accountEnabled": true,
+      "licenseAssignmentStates": [
+        {
+          "skuId": "suite-A",
+          "assignedByGroup": "staff",
+          "state": "Error",
+          "error": "CountViolation"
+        },
+        {
+          "skuId": "suite-B",
+          "assignedByGroup": null,
+          "state": "Active",
+          "error": null
+        }
+      ]
+    },
+    "licenseDetails": [
+      {
+        "skuId": "suite-B",
+        "servicePlans": [
+          {
+            "servicePlanName": "EXCHANGE_S_ENTERPRISE",
+            "provisioningStatus": "Success"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "044",
+    "expectedSku": "suite-A",
+    "user": {
+      "accountEnabled": false,
+      "licenseAssignmentStates": [
+        {
+          "skuId": "suite-A",
+          "assignedByGroup": "staff",
+          "state": "Active",
+          "error": null
+        }
+      ]
+    },
+    "licenseDetails": []
+  },
+  {
+    "id": "045",
+    "expectedSku": "suite-A",
+    "user": {
+      "accountEnabled": true,
+      "licenseAssignmentStates": [
+        {
+          "skuId": "suite-A",
+          "assignedByGroup": "staff",
+          "state": "Active",
+          "error": null
+        }
+      ]
+    }
+  }
+]
